@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="الموقع الشخصي للمصمم والمبرمج YSF Yousef - أعمال، خدمات، مهارات وطرق تواصل." />
+  <title>YSF Yousef | الموقع الشخصي</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="الرئيسية">
+      <span class="brand-mark">YSF</span>
+      <span class="brand-text">Yousef</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">من أنا</a>
+      <a href="#works">أعمالي</a>
+      <a href="#services">خدماتي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع">☾</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-bg-shape shape-one"></div>
+      <div class="hero-bg-shape shape-two"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">مصمم واجهات ومطور مواقع</p>
+        <h1>أصمم مواقع عصرية تساعدك تعرض أعمالك وتكسب ثقة العملاء</h1>
+        <p class="hero-text">
+          أنا <strong>YSF Yousef</strong> أعمل على تصميم وبرمجة مواقع احترافية باستخدام HTML وCSS وJavaScript،
+          مع واجهات عربية جميلة ومتجاوبة مع الهاتف والكمبيوتر.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#works">شاهد أعمالي</a>
+          <a class="btn ghost" href="#contact">اطلب موقعك الآن</a>
+        </div>
+        <div class="quick-stats" aria-label="إحصائيات سريعة">
+          <div><span>10+</span><small>واجهات وتجارب</small></div>
+          <div><span>100%</span><small>تصميم متجاوب</small></div>
+          <div><span>24h</span><small>رد سريع</small></div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="profile-card glass">
+          <div class="avatar-wrap">
+            <img src="assets/img/avatar.svg" alt="صورة رمزية للمبرمج" />
+            <span class="status">متاح للعمل</span>
+          </div>
+          <h2>YSF Yousef</h2>
+          <p>Front-End Web Designer</p>
+          <div class="skill-pills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>UI Design</span>
+          </div>
+        </div>
+        <div class="floating-card floating-one glass">
+          <strong>⚡ سرعة</strong>
+          <span>أداء عالي وتجربة سلسة</span>
+        </div>
+        <div class="floating-card floating-two glass">
+          <strong>📱 متجاوب</strong>
+          <span>يدعم كل الشاشات</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-title reveal">
+        <p>من أنا</p>
+        <h2>أحول الأفكار إلى واجهات جميلة وسهلة الاستخدام</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card glass reveal">
+          <h3>نبذة عني</h3>
+          <p>
+            مصمم ومطور واجهات مهتم ببناء مواقع احترافية للشركات، الصفحات الشخصية، صفحات الهبوط،
+            وأنظمة الإدارة البسيطة. أركز على الشكل الجميل، سهولة الاستخدام، وتنظيم الملفات حتى يكون الموقع قابل للبيع والتعديل.
+          </p>
+        </article>
+        <article class="about-card glass reveal">
+          <h3>ماذا أقدم؟</h3>
+          <ul class="clean-list">
+            <li>تصميم صفحات هبوط Landing Page</li>
+            <li>تصميم مواقع شخصية Portfolio</li>
+            <li>واجهات Dashboard عربية احترافية</li>
+            <li>تحسين الواجهات وجعلها متجاوبة</li>
+          </ul>
+        </article>
+        <article class="about-card glass reveal">
+          <h3>مهاراتي</h3>
+          <div class="progress-list">
+            <label>HTML <span>95%</span></label><div class="bar"><i style="width:95%"></i></div>
+            <label>CSS <span>90%</span></label><div class="bar"><i style="width:90%"></i></div>
+            <label>JavaScript <span>75%</span></label><div class="bar"><i style="width:75%"></i></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section works" id="works">
+      <div class="section-title reveal">
+        <p>معرض الأعمال</p>
+        <h2>نماذج مشاريع يمكن عرضها للزبائن</h2>
+      </div>
+      <div class="filter-tabs reveal">
+        <button class="active" data-filter="all">الكل</button>
+        <button data-filter="web">مواقع</button>
+        <button data-filter="dashboard">أنظمة</button>
+        <button data-filter="game">ألعاب</button>
+      </div>
+      <div class="work-grid">
+        <article class="work-card glass reveal" data-category="web">
+          <img src="assets/img/work-nexalaunch.svg" alt="قالب موقع شركة" />
+          <div>
+            <span>Website Template</span>
+            <h3>NexaLaunch Template</h3>
+            <p>قالب صفحة هبوط احترافي للشركات والخدمات.</p>
+          </div>
+        </article>
+        <article class="work-card glass reveal" data-category="dashboard">
+          <img src="assets/img/work-dashboard.svg" alt="نظام إدارة الأقسام" />
+          <div>
+            <span>Dashboard</span>
+            <h3>Smart Departments Manager</h3>
+            <p>واجهة نظام إدارة أقسام ومختبرات بتصميم حديث.</p>
+          </div>
+        </article>
+        <article class="work-card glass reveal" data-category="web">
+          <img src="assets/img/work-study.svg" alt="تطبيق مساعد الطالب" />
+          <div>
+            <span>Education App</span>
+            <h3>AI Study Assistant</h3>
+            <p>واجهة مساعد دراسي للتلخيص والأسئلة والملاحظات.</p>
+          </div>
+        </article>
+        <article class="work-card glass reveal" data-category="game">
+          <img src="assets/img/work-game.svg" alt="لعبة كرتونية" />
+          <div>
+            <span>Game UI</span>
+            <h3>Dream Chaos Party</h3>
+            <p>فكرة لعبة فوضوية ممتعة بواجهة كرتونية.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-title reveal">
+        <p>خدماتي</p>
+        <h2>خدمات مناسبة للبيع على خمسات أو للعملاء المباشرين</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card glass reveal">
+          <span class="icon">🖥️</span>
+          <h3>تصميم صفحة هبوط</h3>
+          <p>صفحة واحدة احترافية لعرض مشروعك أو خدمتك مع أقسام جاهزة.</p>
+          <strong>يبدأ من 5$</strong>
+        </article>
+        <article class="service-card glass reveal">
+          <span class="icon">🎨</span>
+          <h3>تحسين واجهة موقع</h3>
+          <p>تعديل الألوان، الخطوط، الكروت، وترتيب الصفحة بشكل أفضل.</p>
+          <strong>يبدأ من 10$</strong>
+        </article>
+        <article class="service-card glass reveal">
+          <span class="icon">📱</span>
+          <h3>جعل الموقع متجاوب</h3>
+          <p>ضبط الواجهة حتى تعمل بشكل جميل على الهاتف والتابلت والكمبيوتر.</p>
+          <strong>يبدأ من 10$</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-box glass reveal">
+        <div class="contact-info">
+          <p class="eyebrow">تواصل معي</p>
+          <h2>جاهز أساعدك بتصميم موقعك القادم</h2>
+          <p>اكتب تفاصيل مشروعك وسأجهز لك واجهة مرتبة وقابلة للتعديل والبيع.</p>
+          <div class="contact-links">
+            <a href="mailto:youremail@example.com">📧 youremail@example.com</a>
+            <a href="#">🌐 خمسات / YSF Yousef</a>
+            <a href="#">💼 أعمالي على الإنترنت</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="اسمك" required />
+          <input type="email" placeholder="بريدك الإلكتروني" required />
+          <textarea placeholder="اكتب فكرة المشروع" rows="5" required></textarea>
+          <button class="btn primary" type="submit">إرسال الطلب</button>
+          <small id="formNote">النموذج تجريبي ويمكن ربطه لاحقاً ببريد أو قاعدة بيانات.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> YSF Yousef. جميع الحقوق محفوظة.</p>
+    <a href="#home">العودة للأعلى ↑</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
